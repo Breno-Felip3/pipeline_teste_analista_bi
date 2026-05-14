@@ -5,21 +5,24 @@ desenvolvido como teste técnico para a vaga de Analista de BI I.
 
 ## Estrutura do repositório
 
-
-projeto/
-├── .env                        # Credenciais (Mysql)
+```
+pipeline_teste_analista_bi/
+├── .env                                        # Credenciais (MySQL)
 ├── dataset/
-│   └── base_vendas_comissao.xlsx   # Base original
+│   └── base_vendas_comissao.xlsx               # Base original
 ├── parquet/
-│   └── vendas_comissao.parquet     # Camada Bronze/Silver
-├── notebooks/
-│   └── bronze_layer.ipynb          # Camada bronze
-|   └── silver_layer.ipynb          # Camada silver
-|   └── gold_layer.ipynb            # Camada gold
-└── docs/
-|   └── respostas_analiticas.md     # Respostas às perguntas analíticas
-└── power_bi/
-    └── Graficos teste analista de Bi.pbix     # Arquivo Power Bi com os gráficos gerados
+│   └── vendas_comissao.parquet                 # Camada Bronze/Silver
+├── pipeline/
+│   ├── main.py                                 # Orquestrador do pipeline
+│   ├── BronzeLayer.py                          # Camada Bronze
+│   ├── SilverLayer.py                          # Camada Silver
+│   └── GoldLayer.py                            # Camada Gold
+├── docs/
+│   └── respostas_analiticas.md                 # Respostas às perguntas analíticas
+├── power_bi/
+│   └── Graficos teste analista de Bi.pbix      # Dashboard Power BI
+└── README.md
+```
 
 ---
 
