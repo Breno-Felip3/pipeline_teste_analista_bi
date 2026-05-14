@@ -1,0 +1,12 @@
+Lib/
+include/
+Scripts/
+pyvenv.cfg
+share/
+.env
+__pycache__/
+*.pyc
+*.pyo
+CACHEDIR.TAG
+.pytest_cache/
+*.ipynb
